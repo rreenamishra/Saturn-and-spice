@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book | Saturn & Spice</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body data-page="book">
+<nav><a class="logo" href="index.html">Saturn <span>&</span> Spice</a>
+<ul><li><a data-p="home" href="index.html">Home</a></li><li><a data-p="services" href="services.html">Services</a></li><li><a data-p="stylists" href="stylists.html">Stylists</a></li><li><a data-p="book" href="book.html">Book</a></li><li><a data-p="contact" href="contact.html">Contact</a></li><li id="authLink"></li></ul></nav>
+<div class="page" id="book">
+<div class="banner" style="height:260px"><img class="bg" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=80" alt=""><h1>Book & Pay</h1></div>
+<section><form class="box" id="bookForm">
+<div class="row"><div><label>Full name</label><input id="name" required></div><div><label>Phone</label><input id="phone" type="tel" pattern="[0-9]{10}" required></div></div>
+<div><label>Email</label><input id="email" type="email" required></div>
+<div><label>Service</label><select id="service"></select></div>
+<div><label>Stylist</label><select id="stylist"></select></div>
+<div class="row"><div><label>Date</label><input id="date" type="date" required></div><div><label>Time</label><input id="time" type="time" required></div></div>
+<div><label>Notes</label><textarea id="notes" rows="3"></textarea></div>
+<div class="sum"><div><span>Session fee</span><span id="sub"></span></div><div><span>GST (18%)</span><span id="gst"></span></div><div class="t"><span>Total</span><span id="total"></span></div></div>
+<button class="btn" type="submit">Pay & Confirm Booking</button><div class="msg" id="bmsg"></div></form></section></div>
+<footer><div class="social"><a href="WHATSAPP_LINK_HERE" target="_blank">WhatsApp</a><a href="INSTAGRAM_LINK_HERE" target="_blank">Instagram</a></div>© 2026 SATURN & SPICE · ALL RIGHTS RESERVED</footer>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="app.js"></script></body></html>
